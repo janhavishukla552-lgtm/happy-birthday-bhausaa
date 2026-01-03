@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Bhausa</title>
+
+<!-- Google Font for Cooper Black alternative -->
+<link href="https://fonts.googleapis.com/css2?family=Cooper+Black&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background-image: background.jpg;
+    background-size: cover;
+    background-position: center;
+    font-family: 'Times New Roman', serif;
+    overflow-x: hidden;
+}
+
+/* Flower animation */
+.flower {
+    position: fixed;
+    top: -10%;
+    font-size: 30px;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(110vh); opacity: 0; }
+}
+
+/* Heading */
+h1 {
+    font-family: 'Cooper Black', cursive;
+    font-size: 60px;
+    text-align: center;
+    margin-top: 30px;
+    color: #5a0f2e;
+    text-shadow: 2px 2px 5px #fff;
+}
+
+/* Image frame */
+.frame {
+    width: 300px;
+    margin: 30px auto;
+    padding: 15px;
+    background: #fff;
+    border-radius: 25px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+.frame img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+/* Paragraph */
+.message {
+    width: 70%;
+    margin: auto;
+    font-size: 22px;
+    background: rgba(255,255,255,0.75);
+    padding: 25px;
+    border-radius: 20px;
+    line-height: 1.7;
+}
+
+/* Doodles */
+.doodle {
+    position: absolute;
+    font-size: 40px;
+}
+
+.top-left { top: 20px; left: 20px; }
+.top-right { top: 20px; right: 20px; }
+.bottom-left { bottom: 20px; left: 20px; }
+.bottom-right { bottom: 20px; right: 20px; }
+</style>
+</head>
+
+<body>
+
+<!-- Audio -->
+<audio autoplay loop>
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Flowers -->
+<script>
+for(let i=0;i<30;i++){
+    let flower = document.createElement("div");
+    flower.className = "flower";
+    flower.innerHTML = "🌸";
+    flower.style.left = Math.random()*100 + "vw";
+    flower.style.animationDuration = (5 + Math.random()*5) + "s";
+    document.body.appendChild(flower);
+}
+</script>
+
+<!-- Doodles -->
+<div class="doodle top-left">🎀✨</div>
+<div class="doodle top-right">💐🌷</div>
+<div class="doodle bottom-left">🦋🌼</div>
+<div class="doodle bottom-right">🌸💖</div>
+
+<h1>HAPPIEST BIRTHDAY BHAUSAA</h1>
+
+<div class="frame">
+    <img src="bhaiya.jpg" alt="bhai ka badday hai🍭">
+</div>
+
+<div class="message">
+    BHAUSAAAAAA!!!! HAPPY BDDAYYYY!!🎂 aap khoob jiyo, maje me jiyo, aapki har iccha poori ho, aapki shaadi ho jaaye bhabhi sa se, aapke sundar sundar bacche ho, aap khoob kamao aur khooob bhala karo sabka. 
+aur kya bolu......pta nhi lekin bhaiya, aap humesha aise hi rehna. (gussa kam kar lena) baaki to aise hi rehna. haste khele, or ye jo faltu ki tension lete rehte ho wo lena band karo, sab ho jaayega tension nako!!!
+khub enjoy karo aur hahahahaha karo okay? haa, good.
+dev ko bhi aise pyaar dete rehna, bhabhi sa ko to aap karte hi ho bohot pyaar usme kya hi bolu main...sabse pyaar LENA bhi, dene ke chakkar me lena mat bhul jaana. 
+main bohot abhaari hu aapki presence ke liye, aapki baaton ke liye, sab chiz ke liye, thankyou nhi bol rhi hu bas bta rhi hu. bhagwaan aapko apni chhatra chaaya me liye rahe bade bhaiya, aapke liye sab kuch acche ki kaamna h, tathastu! 🧿🪄
+</div>
+
+</body>
+</html>
+
